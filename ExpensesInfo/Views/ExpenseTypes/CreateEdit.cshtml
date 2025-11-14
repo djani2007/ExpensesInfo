@@ -1,0 +1,23 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Create / Edit Ecpense Type";
+}
+@model ExpenseType
+<h1>Create / Edit Expense Type</h1>
+
+<form asp-action="CreateEdit" method="post" >
+    <input type="hidden" asp-formaction="Id"/>
+
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label"></label>
+        <input asp-for="Name" class=" form-check control"/>
+        <span asp-asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <button class="btn btn-primary" type="submit">OK</button>
+</form>
+
+@section Scripts{
+    <partial name="_ValidationScriptsPartial"/>
+}
